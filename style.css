@@ -21,7 +21,7 @@ nav a{color:var(--maroon);font-weight:600;text-decoration:none}
 @keyframes pet{0%{opacity:1;transform:translate(-50%,-50%)}100%{opacity:0;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) rotate(var(--r))}}
 .mock{margin:56px auto 0;width:300px;position:relative}
 .env{position:relative;border-radius:28px;background:var(--paper);box-shadow:var(--shadow);border:1px solid var(--hair);padding:10px}
-.env img{display:block;width:100%;border-radius:20px;aspect-ratio:390/780;object-fit:cover;object-position:top}
+.env img{display:block;width:100%;height:auto;border-radius:20px;aspect-ratio:390/780;object-fit:cover;object-position:top}
 .flap{position:absolute;left:0;right:0;top:0;height:90px;background:var(--rose);clip-path:polygon(0 0,100% 0,50% 100%);border-radius:28px 28px 0 0;transform-origin:top;animation:flap .6s ease-out .2s both;z-index:2}
 @keyframes flap{to{transform:rotateX(180deg);opacity:0}}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}

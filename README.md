@@ -1,1 +1,2 @@
-Static site for Shagun Lifafa. No build step; serve this folder.
+# lifafa-site
+Next.js marketing site. `npm ci && npm run build`. Screenshots in docs/. Contact: support@thevibecoder.co.in

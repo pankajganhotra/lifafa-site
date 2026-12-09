@@ -1,3 +1,0 @@
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.bar i').forEach(i=>i.style.width=i.dataset.w+'%');io.unobserve(e.target)}}),{threshold:.15});
-document.querySelectorAll('.fu').forEach(e=>io.observe(e));
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('.btn.p[data-petals]').forEach(b=>{let done=0;b.addEventListener('mouseenter',()=>{if(done)return;done=1;for(let i=0;i<12;i++){const p=document.createElement('span');p.className='petal';const a=i/12*6.283;p.style.setProperty('--x',Math.cos(a)*70+'px');p.style.setProperty('--y',Math.sin(a)*70-20+'px');p.style.setProperty('--r',i*40+'deg');b.appendChild(p)}b.classList.add('go')})});

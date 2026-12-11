@@ -1,4 +1,5 @@
 import Effects from "./effects";
+import Signup from "./signup";
 
 export default function Home() {
   return (
@@ -7,7 +8,7 @@ export default function Home() {
 <div className="w"><nav><b>Shagun Lifafa</b><a href="https://www.thevibecoder.co.in/lifafa/DEM0WED01">Demo</a></nav>
 <header className="hero"><h1>Let guests give toward what you <em>actually</em> want.</h1>
 <p className="lead">A shagun wishlist for weddings and housewarmings. Guests pay by UPI straight to you, and you keep one register of every envelope.</p>
-<div className="btns"><a className="btn p" data-petals href="https://www.thevibecoder.co.in/lifafa/DEM0WED01">Try a demo wishlist</a><a className="btn s" href="https://play.google.com/store/apps/details?id=in.co.thevibecoder.lifafa">Get it on Google Play</a></div>
+<div className="btns"><a className="btn p" data-petals href="https://www.thevibecoder.co.in/lifafa/DEM0WED01">Try a demo wishlist</a><a className="btn s" href="#join">Join the waitlist</a></div>
 <div className="mock"><div className="env"><div className="flap"></div><img src="/img/guest.png" alt="Guest page for Aisha and Kabir's wedding wishlist with goal cards" width="390" height="780" /></div></div></header></div>
 <hr className="rule" />
 <section><div className="w"><h2>How it works</h2><div className="steps">
@@ -26,7 +27,7 @@ export default function Home() {
 <details><summary>Who holds the money?</summary><p>Nobody but you. It goes straight to your UPI ID.</p></details>
 <details><summary>Is it free?</summary><p>Yes, there is no charge to list goals or give shagun.</p></details></div></div></section>
 <hr className="rule" />
-<section className="cta"><div className="w"><h2>Start your <em>lifafa</em></h2><p>See what your guests will see, then set up your own.</p><div className="btns"><a className="btn p" data-petals href="https://www.thevibecoder.co.in/lifafa/DEM0WED01">Try a demo wishlist</a><a className="btn s" href="https://play.google.com/store/apps/details?id=in.co.thevibecoder.lifafa">Get it on Google Play</a></div></div></section>
+<section className="cta" id="join"><div className="w"><h2>Start your <em>lifafa</em></h2><p>The Android app for couples is on its way to Google Play. Join the waitlist and we will email you the day it opens, or try the demo now.</p><Signup source="cta" button="Join the waitlist" done="You're on the waitlist. We will email you when Shagun Lifafa opens on Google Play." hint="One email when the app opens. No spam." btnClass="btn p" /><p className="demo-link"><a data-petals href="https://www.thevibecoder.co.in/lifafa/DEM0WED01">Or try a demo wishlist &rarr;</a></p></div></section>
 <footer><a href="/privacy-policy">Privacy policy</a><a href="/terms">Terms</a><p>Shagun Lifafa is made by The Vibe Coder.</p></footer>
 
       <Effects />

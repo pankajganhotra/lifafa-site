@@ -46,3 +46,13 @@ footer a{color:var(--maroon);margin:0 10px}
 .fu{opacity:0;transform:translateY(12px);transition:opacity .6s,transform .6s}.fu.in{opacity:1;transform:none}
 @media(max-width:800px){.steps,.goals{grid-template-columns:1fr}section{padding:32px 0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.fu{opacity:1;transform:none}.flap{display:none}.bar i{width:var(--w)!important}}
+/* signup */
+.signup{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:560px;margin:24px auto 0}
+.signup input[type=email]{flex:1 1 260px;min-width:0;font:inherit;color:var(--ink);background:var(--paper);border:2px solid var(--hair);border-radius:999px;padding:13px 22px}
+.signup input[type=email]:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-color:var(--maroon)}
+.signup button{font:inherit;font-weight:600;cursor:pointer}
+.signup button:disabled{opacity:.6;cursor:wait}
+.signup-hint{flex-basis:100%;text-align:center;color:var(--muted);font-size:14px}
+.cta .signup-msg{text-align:center;font-weight:600;color:var(--leaf);margin:24px 0 0}
+.cta .demo-link{text-align:center;margin:16px 0 0}.demo-link a{color:var(--maroon);font-weight:600}
+.hp,.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

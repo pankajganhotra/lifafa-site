@@ -14,7 +14,7 @@ export default function Page() {
       <h2>Money</h2>
       <p>Payments go from the guest&apos;s UPI app straight to the couple. The app never holds money.</p>
       <h2>This website</h2>
-      <p>This site uses no cookies or analytics.</p>
+      <p>This site uses no cookies or analytics. If you join the waitlist, we keep the email you enter and the date, only to tell you when the app opens on Google Play. It is stored in Google Firebase, never sold or shared. To have it deleted, email us from that address.</p>
     </main>
   );
 }

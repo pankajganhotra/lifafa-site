@@ -3,6 +3,11 @@ import { useEffect } from "react";
 
 export default function Effects() {
   useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    if (!sessionStorage.getItem("v")) {
+      sessionStorage.setItem("v", "1");
+      fetch("/api/visit", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ utm_source: q.get("utm_source") ?? "", ref: document.referrer }), keepalive: true }).catch(() => {});
+    }
     const io = new IntersectionObserver(
       (es) =>
         es.forEach((e) => {

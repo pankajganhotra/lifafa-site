@@ -7,10 +7,10 @@ export default function Home() {
     <>
 
 <div className="w"><nav><b>Lifafa Invites</b><a href="#join">Join the waitlist</a></nav>
-<header className="hero"><h1>Your wedding invite, RSVP and shagun in <em>one</em> WhatsApp link.</h1>
-<p className="lead">Send one link on WhatsApp. Guests see your invite, tell you if they are coming, and can send shagun by UPI straight to you.</p>
-<div className="btns"><a className="btn p" data-petals href="#join">Join the waitlist</a><a className="btn s" href="#pricing">See the price</a></div>
-<SampleInvite /></header></div>
+<header className="hero"><span className="eyebrow rise" style={{["--i" as string]:0}}>Wedding invites on WhatsApp</span><h1 className="rise" style={{["--i" as string]:1}}>Your wedding invite, RSVP and shagun in <em>one</em> WhatsApp link.</h1>
+<p className="lead rise" style={{["--i" as string]:2}}>Send one link on WhatsApp. Guests see your invite, tell you if they are coming, and can send shagun by UPI straight to you.</p>
+<div className="btns rise" style={{["--i" as string]:3}}><a className="btn p" data-petals href="#join">Join the waitlist</a><a className="btn s" href="#pricing">See the price</a></div>
+<div className="rise" style={{["--i" as string]:4}}><SampleInvite /></div></header></div>
 <hr className="rule" />
 <section><div className="w"><h2>How it works</h2><div className="steps">
 <div className="card fu"><div className="num">1</div><h3>Make your invite</h3><p>Pick a design, add your names, dates and venues for every function: haldi, mehendi, sangeet, wedding.</p></div>

@@ -6,10 +6,16 @@ export default function Home() {
     <>
 
 <div className="w"><nav><b>Shagun Lifafa</b><a href="https://www.thevibecoder.co.in/lifafa/DEM0WED01">Demo</a></nav>
-<header className="hero"><h1>Let guests give toward what you <em>actually</em> want.</h1>
-<p className="lead">A shagun wishlist for weddings and housewarmings. Guests pay by UPI straight to you, and you keep one register of every envelope.</p>
-<div className="btns"><a className="btn p" data-petals href="https://www.thevibecoder.co.in/lifafa/DEM0WED01">Try a demo wishlist</a><a className="btn s" href="#join">Join the waitlist</a></div>
-<div className="mock"><div className="env"><div className="flap"></div><img src="/img/guest.png" alt="Guest page for Aisha and Kabir's wedding wishlist with goal cards" width="390" height="780" /></div></div></header></div>
+<header className="hero"><span className="eyebrow rise" style={{"--i":0} as React.CSSProperties}>Shagun wishlist · UPI direct</span>
+<h1 className="rise" style={{"--i":1} as React.CSSProperties}>Let guests give toward what you <em>actually</em> want.</h1>
+<p className="lead rise" style={{"--i":2} as React.CSSProperties}>A shagun wishlist for weddings and housewarmings. Guests pay by UPI straight to you, and you keep one register of every envelope.</p>
+<div className="btns rise" style={{"--i":3} as React.CSSProperties}><a className="btn p" data-petals href="https://www.thevibecoder.co.in/lifafa/DEM0WED01">Try a demo wishlist</a><a className="btn s" href="#join">Join the waitlist</a></div>
+<div className="mock rise" style={{"--i":4} as React.CSSProperties}><div className="env" role="img" aria-label="Sample invite: Aisha and Kabir's wedding wishlist with three goals"><div className="flap"></div>
+<div className="inv-head"><div className="inv-mono" aria-hidden="true">A</div><div className="inv-kind">Wedding · 13 February 2027</div><div className="inv-names">Aisha <i>&amp;</i> Kabir</div><p className="inv-note">Instead of gifts, we are saving for these. Your shagun goes straight to us.</p></div>
+<div className="inv-goal"><div>Honeymoon in Europe<span>8%</span></div><div className="bar"><i data-w="8"></i></div></div>
+<div className="inv-goal"><div>First home down payment<span>23%</span></div><div className="bar"><i data-w="23"></i></div></div>
+<div className="inv-goal"><div>The living room sofa<span style={{color:"var(--ok)"}}>&#10003; Funded</span></div><div className="bar done"><i data-w="100"></i></div></div>
+<a className="btn p inv-cta" href="https://www.thevibecoder.co.in/lifafa/DEM0WED01">Give shagun</a></div></div></header></div>
 <hr className="rule" />
 <section><div className="w"><h2>How it works</h2><div className="steps">
 <div className="card fu"><div className="num">1</div><h3>You list your goals</h3><p>Honeymoon, a first home, a sofa. Add what you are saving for and share one link.</p></div>

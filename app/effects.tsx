@@ -15,7 +15,7 @@ export default function Effects() {
         }),
       { threshold: 0.15 },
     );
-    document.querySelectorAll(".fu").forEach((e) => io.observe(e));
+    document.querySelectorAll(".fu,.env").forEach((e) => io.observe(e));
     const cleanups: (() => void)[] = [() => io.disconnect()];
     if (!matchMedia("(prefers-reduced-motion:reduce)").matches) {
       document.querySelectorAll<HTMLElement>(".btn.p[data-petals]").forEach((b) => {

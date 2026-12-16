@@ -80,17 +80,17 @@ footer a{margin:0 10px}
 .inv-card::before{content:"";position:absolute;left:0;right:0;top:0;height:100px;background:var(--accent);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;animation:flap .9s var(--ease) .6s both;z-index:2}
 @keyframes flap{to{transform:rotateX(180deg);opacity:0}}
 .inv-motif{width:64px;height:64px;color:var(--accent);display:block;margin:0 auto var(--s-2);opacity:.85}
-.inv-kicker{margin:0;color:var(--ink-2);font-size:1rem;line-height:22px}
+.inv-kicker{margin:0;color:var(--ink-2);font-size:1rem;line-height:1.5}
 .inv-names{font:700 42px/1.1 var(--font-display),Georgia,serif;color:var(--ink);margin:var(--s-2) 0}
 .inv-names em{color:var(--accent)}
 .inv-events{list-style:none;padding:0;margin:var(--s-4) 0 var(--s-2);border-top:1px solid var(--line);text-align:left}
-.inv-events li{display:flex;justify-content:space-between;gap:var(--s-3);padding:var(--s-2) 4px;border-bottom:1px solid var(--line);font-size:1rem;line-height:22px}
+.inv-events li{display:flex;justify-content:space-between;gap:var(--s-3);padding:var(--s-2) 4px;border-bottom:1px solid var(--line);font-size:1rem;line-height:1.5}
 .inv-events b{color:var(--accent)}.inv-events span{color:var(--ink-2);font-variant-numeric:tabular-nums}
 .inv-venue{margin:var(--s-2) 0 var(--s-4);font-weight:600;font-size:1rem}
 .inv-rsvp{display:block;background:var(--base);border:1px solid var(--line);border-radius:var(--r-md);padding:var(--s-3)}
 .inv-q{display:block;font-weight:600;font-size:1rem;color:var(--ink)}
 .inv-btns{display:flex;gap:var(--s-2);justify-content:center;margin-top:var(--s-2);flex-wrap:wrap}
-.chip{font-size:1rem;line-height:20px;padding:6px 14px;border-radius:var(--r-pill);border:1.5px solid var(--accent);color:var(--accent);background:var(--surface)}
+.chip{font-size:1rem;line-height:1.5;padding:6px 14px;border-radius:var(--r-pill);border:1.5px solid var(--accent);color:var(--accent);background:var(--surface)}
 .chip.on{background:var(--accent);color:#fff}
 .inv-shagun{display:block;margin-top:var(--s-3);padding:12px;border-radius:var(--r-pill);background:var(--ok);color:#fff;font-weight:600;font-size:1rem}
 .invite figcaption{margin-top:var(--s-4);color:var(--ink-2);font-size:1rem}
@@ -109,7 +109,7 @@ footer a{margin:0 10px}
 
 /* waitlist form */
 .wl{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-4);max-width:640px;margin:var(--s-6) auto 0;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh-2);padding:var(--s-6)}
-.wl label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:1rem;line-height:22px;color:var(--ink)}
+.wl label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:1rem;line-height:1.5;color:var(--ink)}
 .wl input:not([type=radio]):not([type=hidden]),.wl select{font:inherit;font-weight:400;color:var(--ink);background-color:var(--surface);border:1.5px solid var(--line);border-radius:var(--r-sm);min-height:52px;padding:0 var(--s-4);min-width:0;transition:border-color .2s,box-shadow .2s}
 .wl select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--accent) 50%),linear-gradient(-45deg,transparent 50%,var(--accent) 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
 .wl input::placeholder{color:#7D6C70}
@@ -124,7 +124,7 @@ footer a{margin:0 10px}
 .wl input[type=radio]{width:20px;height:20px;accent-color:var(--accent);margin:0}
 .wl button{grid-column:1/-1;justify-self:center;min-height:52px}
 .wl button:disabled{opacity:.6;cursor:wait;transform:none}
-.signup-hint{grid-column:1/-1;text-align:center;color:var(--ink-2);font-size:1rem;line-height:20px}
+.signup-hint{grid-column:1/-1;text-align:center;color:var(--ink-2);font-size:1rem;line-height:1.5}
 .signup-hint.bad{color:var(--err);font-weight:600}
 .signup-hint svg{vertical-align:-3px;margin-right:6px}
 .signup-ok{max-width:480px;margin:var(--s-6) auto 0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh-2);padding:var(--s-7) var(--s-6);animation:pop .5s var(--ease) both;text-align:center}
